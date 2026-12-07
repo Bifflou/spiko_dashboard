@@ -1,47 +1,47 @@
 {
   "eutbl": {
-    "nav": 1.064479,
+    "nav": 1.064555,
     "currency": "EUR",
-    "updated": "2026-12-05"
+    "updated": "2026-12-07"
   },
   "ustbl": {
-    "nav": 1.105178,
+    "nav": 1.105567,
     "currency": "USD",
-    "updated": "2026-12-05"
+    "updated": "2026-12-07"
   },
   "uktbl": {
     "nav": 1.038,
     "currency": "GBP",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "spkcc": {
     "nav": 1.032,
     "currency": "USD",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "eurspkcc": {
-    "nav": 1.003423,
+    "nav": 1.008428,
     "currency": "EUR",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "safo": {
-    "nav": 1.030677,
+    "nav": 1.030799,
     "currency": "USD",
-    "updated": "2026-12-05"
+    "updated": "2026-12-07"
   },
   "eursafo": {
-    "nav": 1.01898,
+    "nav": 1.019058,
     "currency": "EUR",
-    "updated": "2026-12-05"
+    "updated": "2026-12-07"
   },
   "gbpsafo": {
     "nav": 1.031,
     "currency": "GBP",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "chfsafo": {
     "nav": 1.0,
     "currency": "CHF",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   }
 }
