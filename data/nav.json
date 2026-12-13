@@ -12,17 +12,17 @@
   "uktbl": {
     "nav": 1.039,
     "currency": "GBP",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "spkcc": {
     "nav": 1.032,
     "currency": "USD",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "eurspkcc": {
-    "nav": 1.003192,
+    "nav": 1.004002,
     "currency": "EUR",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "safo": {
     "nav": 1.031528,
@@ -37,11 +37,11 @@
   "gbpsafo": {
     "nav": 1.032,
     "currency": "GBP",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   },
   "chfsafo": {
     "nav": 1.001,
     "currency": "CHF",
-    "updated": "2026-12-12"
+    "updated": "2026-12-13"
   }
 }
