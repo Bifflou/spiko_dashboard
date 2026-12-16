@@ -25,14 +25,14 @@
     "updated": "2026-12-16"
   },
   "safo": {
-    "nav": 1.031786,
+    "nav": 1.031914,
     "currency": "USD",
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
   },
   "eursafo": {
-    "nav": 1.019682,
+    "nav": 1.01976,
     "currency": "EUR",
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
   },
   "gbpsafo": {
     "nav": 1.032,
